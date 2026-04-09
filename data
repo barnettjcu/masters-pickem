@@ -1,0 +1,4 @@
+netlify.toml
+   package.json
+   public/index.html
+   netlify/functions/scores.js
